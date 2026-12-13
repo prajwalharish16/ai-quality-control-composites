@@ -15,7 +15,7 @@ Carbon-fibre reinforced polymer (CFRP) is used in cars, aircraft and wind energy
 flowchart LR
     A(["4 research<br/>questions"]) --> B(["Literature search<br/>4 databases"])
     B --> C(["Screening<br/>peer-reviewed,<br/>empirical results"])
-    C --> D(["Themes<br/>methods, sensors,<br/>defects, outcomes"])
+    C --> D(["Theme<br/>extraction"])
     D --> E(["Case evidence<br/>automotive CFRP"])
     E --> F(["Gaps and<br/>outlook"])
     style A fill:#0E7490,color:#FFFFFF,stroke:#0E7490
